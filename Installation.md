@@ -17,7 +17,7 @@ DFIRTrack was successfully installed on the following distributions / versions:
 * install `virtualenv`: `$ sudo apt install -y virtualenv`
 * create virtual environment: `$ virtualenv -p /usr/bin/python3 ~/dfirtrack_venv`
 * change to virtual environment: `$ source ~/dfirtrack_venv/bin/activate`
-* install dependencies: `(dfirtrack_venv) $ pip3 install -r requirements.txt`
+* install dependencies: `(dfirtrack_venv) $ pip3 install -r ~/dfirtrack/requirements.txt`
 
 ## Development server
 
