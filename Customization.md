@@ -1,6 +1,6 @@
 # Customization
 
-_The following explanations only apply for **development** branch at the moment._
+_The following explanations only apply for **develop** branch at the moment._
 
 ## Non-changeable items
 
