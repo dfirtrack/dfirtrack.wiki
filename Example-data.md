@@ -15,7 +15,7 @@ The following steps are necessary to import database for using with PostgreSQL.
 * delete already existing database (if necessary, e. g. because of Ansible): `psql> # DROP DATABASE dfirtrack;`
 * create clean database: `psql> # CREATE DATABASE dfirtrack;`
 * leave `psql`: `psql> # \q`
-* import example database `sudo -u postgres psql dfirtrack < dfirtrack_example.sql`
+* import example database `sudo -u postgres psql dfirtrack < example_data/dfirtrack_example.sql`
 * login to DFIRTrack (web interface) using username "forensics" and password "foobar123!"
 
 
