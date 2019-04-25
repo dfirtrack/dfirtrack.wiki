@@ -2,9 +2,22 @@
 
 _The following explanations only apply for **develop** branch at the moment._
 
-To test some importing features (known as "Importers" or "Creators") of DFIRTrack, some files containing example data are delivered.
+To test some importing features (named "Importers" or "Creators") of DFIRTrack, some files containing example data are delivered.
 These files should help you to understand, how some features work.
-They should also show you, how formats of files are expected to be (note that there is no complete test for proper format or content in every case at the moment).
+They should also show you, how formats of files are expected to be (note that there is no complete testing implemented so far for proper format or content in every case).
+
+## Database with example case data
+
+To test DFIRTrack with some data, a test database was created.
+The following steps are necessary to import database for using with PostgreSQL.
+
+* login to database management system using `psql`: `$ sudo -u postgresql psql`
+* delete already existing database (if necessary, e. g. because of Ansible): `psql> # DROP DATABASE dfirtrack;`
+* create clean database: `psql> # CREATE DATABASE dfirtrack;`
+* leave `psql`: `psql> # \q`
+* import example database `sudo -u postgres psql dfirtrack < dfirtrack_example.sql`
+* login to DFIRTrack (web interface) using username "forensics" and password "foobar123!"
+
 
 ## Systems creator
 
@@ -12,7 +25,7 @@ They should also show you, how formats of files are expected to be (note that th
 
 This _creator_ creates a bunch of systems with same subset of properties (but of course different hostnames / system names).
 It is useful for creating a lot of similar systems without the need of generating them by hand.
-If you also have IPs for the systems use the _importer_ below.
+If you also have IPs for the systems use the importer below.
 
 ### How to use it
 
@@ -32,7 +45,7 @@ You certainly have to refresh the browser until the task is finished because it 
 This _importer_ importes a bunch of systems with same subset of properties (but of course different hostnames / system names).
 In addition to the creator mentioned above an IP per system is provided.
 So you are able to create a lot of similar systems with their IPs without the need of generating them by hand.
-If you do not have IPs for the systems use the _creator_ above.
+If you do not have IPs for the systems use the creator above.
 
 ### How to use it
 
