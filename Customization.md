@@ -23,5 +23,5 @@ This can be done in `dfirtrack_main.templates.dfirtrack_main.includes`.
 * Taskpriority: `button_taskpriority.html`
 * Taskstatus: `button_taskstatus.html`
 
-Adding or editing them shout be self-explanatory.
+Adding or editing them should be self-explanatory.
 The servers have to be restarted afterwards.
