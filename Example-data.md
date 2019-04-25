@@ -17,8 +17,9 @@ It is useful for creating a lot of similar systems without the need of generatin
 
 This applies to the module `dfirtrack_main.creator.systems_creator.systems_creator`.
 Therefore the corresponding file is also named `dfirtrack_main.creator.systems_creator.systems_creator`.
+
 You can find the creator in the systems list page at the button "Creator".
 Copy the content of the file (strictly speaking just a list of system names) to the text field.
 Edit the rest of the data as it is needed.
-After hitting "Save" button the systems will be created
+After hitting "Save" button the systems will be created.
 You certainly have to refresh the browser until the task is finished because it is asynchronously executed by _Q Cluster_.
