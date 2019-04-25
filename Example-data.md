@@ -12,6 +12,7 @@ They should also show you, how formats of files are expected to be (note that th
 
 This _creator_ creates a bunch of systems with same subset of properties (but of course different hostnames / system names).
 It is useful for creating a lot of similar systems without the need of generating them by hand.
+If you also have IPs for the systems use the _importer_ below.
 
 ### How to use it
 
@@ -20,6 +21,31 @@ Therefore the corresponding file is also named `dfirtrack_main.creator.systems_c
 
 You can find the creator in the systems list page at the button "Creator".
 Copy the content of the file (strictly speaking just a list of system names) to the text field.
+Edit the rest of the data as it is needed.
+After hitting "Save" button the systems will be created.
+You certainly have to refresh the browser until the task is finished because it is asynchronously executed by _Q Cluster_.
+
+## Systems and IPs importer
+
+### What it is good for
+
+This _importer_ importes a bunch of systems with same subset of properties (but of course different hostnames / system names).
+In addition to the creator mentioned above an IP per system is provided.
+So you are able to create a lot of similar systems with their IPs without the need of generating them by hand.
+If you do not have IPs for the systems use the _creator_ above.
+
+### How to use it
+
+This applies to the module `dfirtrack_main.importer.file.csv.systems_ips`.
+Therefore the corresponding files are named `dfirtrack_main.importer.file.csv.systems_ips__valid` and `dfirtrack_main.importer.file.csv.systems_ips__invalid`.
+As the names suggest one file contains legit data for testing.
+The other file is intended to show file format evaluating capabilities of DFIRTrack.
+Note that because of _Q Cluster_ there are no messages for wrong lines at the moment.
+You can see the results of format checks within the log file of DFIRTrack.
+
+You can find the importer in the systems list page at the button "Import CSV with IPs".
+The file is expected to be a CSV with system name in first column and IP address in second column.
+Choose the mentioned file (you have to place it within your local file system before).
 Edit the rest of the data as it is needed.
 After hitting "Save" button the systems will be created.
 You certainly have to refresh the browser until the task is finished because it is asynchronously executed by _Q Cluster_.
