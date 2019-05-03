@@ -18,6 +18,18 @@ The following steps are necessary to import database for using with PostgreSQL.
 * import example database `$ sudo -u postgres psql dfirtrack < example_data/dfirtrack_example.sql`
 * login to DFIRTrack (web interface) using username "forensics" and password "foobar123!"
 
+## Using example casa data in docker container
+
+The following steps are necessary to import the example case database into the docker container:
+* close the open database connections by stopping the dfirtrack_app_1 docker container: `$ docker stop dfirtrack_app_1`
+* copy the example case databse sql file to the docker container: `$ docker cp example_data/dfirtrack_example.sql dfirtrack_db_1:/dfirtrack_example.sql`
+* run a bash prompt inside the docker container of the psql database: `$ docker exec -it dfirtrack_db_1 /bin/bash`
+* delete already existing database (if necessary, e. g. because of Ansible): `root: $ dropdb -U dfirtrack dfirtrack`
+* create clean database: `root: $ creatdb -U dfirtrack dfirtrack`
+* import example database `root: $ psql -U dfirtrack dfirtrack < example_data/dfirtrack_example.sql`
+* exit the bash prompt in docker container `dfirtrack_db_1`: `root: $ exit`
+* start the dfirtrack_app_1 docker container: `$ docker start dfirtrack_app_1`
+* login to DFIRTrack (web interface) using username "forensics" and password "foobar123!"
 
 ## Systems creator
 
