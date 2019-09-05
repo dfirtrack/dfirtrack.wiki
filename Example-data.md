@@ -1,7 +1,5 @@
 # Playing around with example data
 
-_The following explanations only apply for **develop** branch at the moment._
-
 To test some importing features (named "Importers" or "Creators") of DFIRTrack, some files containing example data are delivered.
 These files should help you to understand, how some features work.
 They should also show you, how formats of files are expected to be (note that there is no complete testing implemented so far for proper format or content in every case).
