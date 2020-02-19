@@ -72,3 +72,20 @@ Choose the mentioned file (you have to place it within your local file system be
 Edit the rest of the data as it is needed.
 After hitting "Save" button the systems will be created.
 You certainly have to refresh the browser until the task is finished because it is asynchronously executed by _Q Cluster_.
+
+## Clear database
+
+To reuse an instance of DFIRTrack you don't have to reinstall everything.
+The only dump of data (excepting meta data like log files) is the PostgreSQL database.
+So after deleting the old and creating a new database you should be fine.
+
+* login to database management system using `psql`: `$ sudo -u postgresql psql`
+* delete already existing database: `psql> # DROP DATABASE dfirtrack;`
+    * note that no programs (e. g. service, development server) are allowed to touch the database at that time
+* create a fresh database: `psql> # CREATE DATABASE dfirtrack;`
+* leave database management: `psql> # \q`
+* change to virtual environment (if not done yet): `$ source ~/dfirtrack_venv/bin/activate`
+* switch to directory: `(dfirtrack_venv) $ cd ~/dfirtrack`
+* migrate database content: `(dfirtrack_venv) $ python3 manage.py migrate`
+* create admin user and follow the provided instructions: `(dfirtrack_venv) $ python3 manage.py createsuperuser`
+* start development server or service
