@@ -3,7 +3,8 @@
 ## System creator
 
 * Module: `dfirtrack_main.creator.system_creator.system_creator`
-* Example file: `example_data/dfirtrack_main_creator_system_creator_system_creator.txt`
+* Example file:
+    * `example_data/dfirtrack_main_creator_system_creator_system_creator.txt`
 
 ### What it is good for
 
@@ -19,12 +20,12 @@ Edit the rest of the data as it is needed.
 After hitting "Save" button the systems will be created.
 You certainly have to refresh the browser until the task is finished because it is asynchronously executed by _Q Cluster_.
 
-## System importer
+## System file importer (CSV)
 
 * Module: `dfirtrack_main.importer.file.csv.system`
 * Example files:
-    * `dfirtrack_main_importer_file_csv_system__valid.csv`
-    * `dfirtrack_main_importer_file_csv_system__invalid.csv`
+    * `example_data/dfirtrack_main_importer_file_csv_system__valid.csv`
+    * `example_data/dfirtrack_main_importer_file_csv_system__invalid.csv`
 * Version: v0.3.4 or above
 
 ### What it is good for
@@ -37,7 +38,8 @@ If you do not have IPs for the systems you may use the creator above.
 On the one hand you may choose to provide other attributes during each run through the web interface.
 This makes sense if you need to use different attributes every time.
 On the other hand there is the possibility to set the attributes in a config file (`dfirtrack.config`), if they remain the same with every upload.
-_Provisioning of other attributes through CSV file is planned in the future._
+
+_The possibility of provisioning other attributes through CSV file is planned for the future._
 
 ### How to use it
 
