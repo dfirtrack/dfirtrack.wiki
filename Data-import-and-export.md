@@ -37,7 +37,11 @@ If you do not have IPs for the systems you may use the creator above.
 
 On the one hand you may choose to provide other attributes during each run through the web interface.
 This makes sense if you need to use different attributes every time.
+
 On the other hand there is the possibility to set the attributes in a config file (`dfirtrack.config`), if they remain the same with every upload.
+So you only have to upload the file and everything else happens automatically.
+
+[[graphics/02_csv_importer_none.png]]
 
 _The possibility of provisioning other attributes through CSV file is planned for the future._
 
