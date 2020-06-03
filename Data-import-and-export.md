@@ -26,7 +26,7 @@ You certainly have to refresh the browser until the task is finished because it 
 * Example files:
     * `example_data/dfirtrack_main_importer_file_csv_system__valid.csv`
     * `example_data/dfirtrack_main_importer_file_csv_system__invalid.csv`
-* Version: v0.3.4 or above
+* Version: _v0.3.4_ or above
 
 ### What it is good for
 
@@ -56,3 +56,24 @@ After hitting "Save" button the systems will be created.
 There are two example files.
 As the names suggest one file contains legit data for testing.
 The other file is intended to show file format evaluating capabilities of DFIRTrack.
+
+### How to configure it
+
+Configuration takes place in `dfirtrack.config`.
+
+Here you can define whether the CSV file has a header or not.
+An important choice is whether existing systems should be updated or skipped.
+Within the main part, you can determine which column contains the system name and the IP address (note that the index starts with 0 / zero).
+Also you can say whether an IP address is contained at all.
+
+[[graphics/11_config.png]]
+
+Within the next section you may choose whether other system-related attributes should be set through the config file (`True`) or the web interface (`False`).
+
+[[graphics/12_config.png]]
+
+The next section is for defining the values for the attributes to be set through the config file.
+Very helfpul if you need to apply the same attributes with every upload.
+Especially with growing number of systems and you simply add the new ones and leave the existing ones untouched (`CSV_SKIP_EXISTING_SYSTEM = True`).
+
+[[graphics/13_config.png]]
