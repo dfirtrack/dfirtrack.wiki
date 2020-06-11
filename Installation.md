@@ -30,5 +30,5 @@ DFIRTrack was successfully tested and installed on the following distributions /
 
 ## Production installation
 
-* use [Ansible for DFIRTrack](https://github.com/stuhli/dfirtrack_ansible) and follow the steps provided in its [README.md](https://github.com/stuhli/dfirtrack_ansible/blob/master/README.md)
+* use Ansible for DFIRTrack and follow the steps provided in its [Wiki](https://github.com/stuhli/dfirtrack/wiki/Ansible)
 * or use your own favorite setup
