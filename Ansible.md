@@ -57,7 +57,7 @@ For production usage (not publicly available!!!) it is recommended to think abou
 * path for database backup,
 * URL for reaching the web interface (`<FQDN>`),
 * service name for nginx logging,
-* path for ngingx static webserver files,
+* path for nginx static web server files,
 * organization name and unit for self signed SSL certificates.
 
 ### Execution of Ansible playbook
@@ -110,7 +110,6 @@ These are also needed for minimal installation:
 * `postgresql`,
 * `psycopg2-binary`,
 * `python-psycopg2`
-* `python-psycopg2`,
 * `python-setuptools`,
 * `python3-pip`,
 * `python3-virtualenv`,

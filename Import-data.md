@@ -31,7 +31,7 @@ You certainly have to refresh the browser until the task is finished because it 
 
 ### What it is good for
 
-This _importer_ importes a bunch of systems with same subset of properties (but of course different hostnames / system names) through a CSV file.
+This _importer_ imports a bunch of systems with same subset of properties (but of course different hostnames / system names) through a CSV file.
 In addition to the creator mentioned above an optional IP per system may be provided.
 So you are able to create a lot of similar systems with their IPs without the need of generating them by hand.
 If you do not have IPs for the systems you may use the creator above.
@@ -74,7 +74,7 @@ Within the next section you may choose whether other system-related attributes s
 [[graphics/12_config.png]]
 
 The next section is for defining the values for the attributes to be set through the config file.
-Very helfpul if you need to apply the same attributes with every upload.
+Very helpful if you need to apply the same attributes with every upload.
 Especially with growing number of systems and you simply add the new ones and leave the existing ones untouched (`CSV_SKIP_EXISTING_SYSTEM = True`).
 
 [[graphics/13_config.png]]

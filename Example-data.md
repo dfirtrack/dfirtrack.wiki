@@ -11,7 +11,7 @@ You can find them in the folder `example_data`.
 To test DFIRTrack with some data, a test database was created.
 The following steps are necessary to import database for using with PostgreSQL.
 
-* login to database management system using `psql`: `$ sudo -u postgresql psql`
+* login to database management system using `psql`: `$ sudo -u postgres psql`
 * delete already existing database (if necessary, e. g. because of Ansible): `psql> # DROP DATABASE dfirtrack;`
 * create clean database: `psql> # CREATE DATABASE dfirtrack;`
 * leave `psql`: `psql> # \q`
@@ -22,10 +22,10 @@ The following steps are necessary to import database for using with PostgreSQL.
 
 The following steps are necessary to import the example case database into the docker container:
 * close the open database connections by stopping the "dfirtrack\_app\_1" docker container: `$ docker stop dfirtrack_app_1`
-* copy the example case databse sql file to the docker container: `$ docker cp example_data/dfirtrack_example.sql dfirtrack_db_1:/dfirtrack_example.sql`
+* copy the example case database sql file to the docker container: `$ docker cp example_data/dfirtrack_example.sql dfirtrack_db_1:/dfirtrack_example.sql`
 * run a bash prompt inside the docker container of the psql database: `$ docker exec -it dfirtrack_db_1 /bin/bash`
 * delete already existing database (if necessary, e. g. because of Ansible): `root: $ dropdb -U dfirtrack dfirtrack`
-* create clean database: `root: $ creatdb -U dfirtrack dfirtrack`
+* create clean database: `root: $ createdb -U dfirtrack dfirtrack`
 * import example database `root: $ psql -U dfirtrack dfirtrack < example_data/dfirtrack_example.sql`
 * exit the bash prompt in docker container `dfirtrack_db_1`: `root: $ exit`
 * start the "dfirtrack\_app\_1" docker container: `$ docker start dfirtrack_app_1`
@@ -37,7 +37,7 @@ To reuse an instance of DFIRTrack after testing you don't have to reinstall ever
 The only dump of data (excepting meta data like log files) is the PostgreSQL database.
 So after deleting the old and creating a new database you should be fine.
 
-* login to database management system using `psql`: `$ sudo -u postgresql psql`
+* login to database management system using `psql`: `$ sudo -u postgres psql`
 * delete already existing database: `psql> # DROP DATABASE dfirtrack;`
     * note that no programs (e. g. service, development server) are allowed to touch the database at that time
 * create a fresh database: `psql> # CREATE DATABASE dfirtrack;`

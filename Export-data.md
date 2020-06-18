@@ -59,11 +59,11 @@ This can be helpful if the target audience needs explanations (aka notes) about 
 
 This is possible for:
 
-* systemstatus
-* analysisstatus
-* reasons
-* recommendations
-* tags
+* Systemstatus
+* Analysisstatus
+* Reasons
+* Recommendations
+* Tags
 
 Note that only separate worksheets are exported for the attributes that are also selected for export in the spreadsheet.
 Also there has to exist at least one instance of the attribute.
