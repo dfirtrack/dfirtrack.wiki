@@ -83,6 +83,8 @@ This module exports plain text files in markdown format.
 This is either done sorted by domain or in a plain folder structure.
 Intention is to get a web-based project documentation for use with [MkDocs](https://github.com/mkdocs/mkdocs).
 
+[[graphics/31_markdown_exporter.png]] [[graphics/32_markdown_exporter.png]]
+
 ### How to use it
 
 You can find both options in the systems list page.
