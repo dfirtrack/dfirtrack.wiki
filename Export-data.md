@@ -1,5 +1,11 @@
 # Export data
 
+To support reporting all systems can be exported to spreadsheets (all systems in one spreadsheet) or markdown files (one file per system).
+You can separately decide for every system whether an export should take place or not which comes in handy for systems that are not "report-ready".
+Spreadsheet and markdown exporter are activated by default for every system.
+
+[[graphics/26_spreadsheet_exporter.png]] [[graphics/33_markdown_exporter.png]]
+
 ## Spreadsheet exporter (CSV)
 
 * Module: `dfirtrack_main.exporter.spreadsheet.csv.system`
@@ -102,8 +108,3 @@ Configuration takes place in `dfirtrack.config`.
 
 Only variable that needs to be set is `MARKDOWN_PATH`, which expects an absolute path to a markdown project.
 If [Ansible](https://github.com/stuhli/dfirtrack/wiki/Ansible) was used to deploy DFIRTrack, an instance of markdown project is also created on the server.
-
-You can separately decide for every system whether an export should take place or not which comes in handy for systems that are not "report-ready".
-Spreadsheet and markdown exporter are activated by default for every system.
-
-[[graphics/26_spreadsheet_exporter.png]] [[graphics/33_markdown_exporter.png]]
