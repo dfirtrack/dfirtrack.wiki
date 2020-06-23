@@ -29,7 +29,7 @@ This can be done in `dfirtrack_main.templates.dfirtrack_main.includes`.
 Adding or editing them should be self-explanatory.
 The servers have to be restarted afterwards.
 Either the development server or any other used WSGI application.
-Do not forget to update the static files into your web server directory (`(dfirtrack_venv) $ python3 manage.py collectstatic`) in the latter case.
+Do not forget to update the static files into your web server directory (`(venv) $ python3 manage.py collectstatic`) in the latter case.
 
 ## Large-scale data
 

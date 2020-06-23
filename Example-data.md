@@ -42,8 +42,8 @@ So after deleting the old and creating a new database you should be fine.
     * note that no programs (e. g. service, development server) are allowed to touch the database at that time
 * create a fresh database: `psql> # CREATE DATABASE dfirtrack;`
 * leave database management: `psql> # \q`
-* change to virtual environment (if not done yet): `$ source ~/dfirtrack_venv/bin/activate`
-* switch to directory: `(dfirtrack_venv) $ cd ~/dfirtrack`
-* migrate database content: `(dfirtrack_venv) $ python3 manage.py migrate`
-* create admin user and follow the provided instructions: `(dfirtrack_venv) $ python3 manage.py createsuperuser`
+* activate virtual environment (if not done yet): `$ source ~/dfirtrack/venv/bin/activate`
+* switch to directory: `(venv) $ cd ~/dfirtrack`
+* migrate database content: `(venv) $ python3 manage.py migrate`
+* create admin user and follow the provided instructions: `(venv) $ python3 manage.py createsuperuser`
 * start development server or service
