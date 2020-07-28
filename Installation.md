@@ -15,6 +15,7 @@ DFIRTrack was successfully tested and installed on the following distributions /
 * acitvate virtual environment: `$ source ~/dfirtrack/venv/bin/activate`
 * install dependencies: `(venv) $ pip3 install -r ~/dfirtrack/requirements.txt`
 * change to DFIRTrack folder: `(venv) $ cd ~/dfirtrack`
+* setup initial database data: `(venv) $ python3 manage.py migrate`
 * create admin user and follow the provided instructions: `(venv) $ python3 manage.py createsuperuser`
 * start development server: `(venv) $ python3 manage.py runserver` or `(venv) $ python3 manage.py runserver 0:8000`
 * browse to [localhost:8000](http://localhost:8000) or <IP>:8000 and log in
