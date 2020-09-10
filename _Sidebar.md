@@ -2,6 +2,7 @@
 * Installation
     * [Installation](https://github.com/stuhli/dfirtrack/wiki/Installation)
     * [Ansible](https://github.com/stuhli/dfirtrack/wiki/Ansible)
+    * [Docker](https://github.com/stuhli/dfirtrack/wiki/Docker)
 * Usage
     * [Example data](https://github.com/stuhli/dfirtrack/wiki/Example-data)
     * [Import data](https://github.com/stuhli/dfirtrack/wiki/Import-data)
