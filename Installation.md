@@ -12,7 +12,7 @@ DFIRTrack was successfully tested and installed on the following distributions /
 
 * clone repository: `$ git clone https://github.com/stuhli/dfirtrack.git ~/dfirtrack`
 * create virtual environment: `$ virtualenv -p /usr/bin/python3 ~/dfirtrack/venv`
-* acitvate virtual environment: `$ source ~/dfirtrack/venv/bin/activate`
+* activate virtual environment: `$ source ~/dfirtrack/venv/bin/activate`
 * install dependencies: `(venv) $ pip3 install -r ~/dfirtrack/requirements.txt`
 * change to DFIRTrack folder: `(venv) $ cd ~/dfirtrack`
 * setup initial database data: `(venv) $ python3 manage.py migrate`
