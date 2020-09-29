@@ -1,17 +1,15 @@
 # Docker
 
-An experimental Docker Compose environment for local-only usage is provided in this project.
-Run the following command in the project root directory to start the environment:
+* Version: _v0.4.1_ or above
+
+A Docker Compose environment for local or production usage is provided in this project.
+Run the following command in the `docker` directory to start the environment:
 
 ```
 docker-compose up
 ```
 
-A user *admin* is already created.
-A password can be set with:
+Internal variables can be set via `docker/.env`.
+The container has to be rebuild afterwards.
 
-```
-docker/setup_admin.sh
-```
-
-The application is located at [localhost:8000](http://localhost:8000).
+Further details can be found in `docker/README.md`.
