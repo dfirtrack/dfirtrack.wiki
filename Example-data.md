@@ -6,31 +6,6 @@ They should also show you, how formats of files are expected to be (note that th
 They are essentially named after the corresponding python modules to make them easier to find if you want to adapt them.
 You can find them in the folder `example_data`.
 
-## Database with example case data
-
-To test DFIRTrack with some data, a test database was created.
-The following steps are necessary to import database for using with PostgreSQL.
-
-* login to database management system using `psql`: `$ sudo -u postgres psql`
-* delete already existing database (if necessary, e. g. because of Ansible): `psql> # DROP DATABASE dfirtrack;`
-* create clean database: `psql> # CREATE DATABASE dfirtrack;`
-* leave `psql`: `psql> # \q`
-* import example database `$ sudo -u postgres psql dfirtrack < example_data/dfirtrack_example.sql`
-* login to DFIRTrack (web interface) using username "forensics" and password "foobar123!"
-
-## Using example case data in docker container
-
-The following steps are necessary to import the example case database into the docker container:
-* close the open database connections by stopping the "dfirtrack\_app\_1" docker container: `$ docker stop dfirtrack_app_1`
-* copy the example case database sql file to the docker container: `$ docker cp example_data/dfirtrack_example.sql dfirtrack_db_1:/dfirtrack_example.sql`
-* run a bash prompt inside the docker container of the psql database: `$ docker exec -it dfirtrack_db_1 /bin/bash`
-* delete already existing database (if necessary, e. g. because of Ansible): `root: $ dropdb -U dfirtrack dfirtrack`
-* create clean database: `root: $ createdb -U dfirtrack dfirtrack`
-* import example database `root: $ psql -U dfirtrack dfirtrack < example_data/dfirtrack_example.sql`
-* exit the bash prompt in docker container `dfirtrack_db_1`: `root: $ exit`
-* start the "dfirtrack\_app\_1" docker container: `$ docker start dfirtrack_app_1`
-* login to DFIRTrack (web interface) using username "forensics" and password "foobar123!"
-
 ## Clear database
 
 To reuse an instance of DFIRTrack after testing you don't have to reinstall everything.
