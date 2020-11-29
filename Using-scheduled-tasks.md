@@ -23,4 +23,4 @@ In Django admin page navigate to _Django Q_ and _Scheduled tasks_.
 Create a new scheduled task calling the function `dfirtrack_config.views.statushistory.statushistory_save_cron`.
 Choose the time as you prefer, e. g. one time a day.
 
-[[graphics/42_scheduled_tasks_status]]
+[[graphics/42_scheduled_tasks_status.png]]
