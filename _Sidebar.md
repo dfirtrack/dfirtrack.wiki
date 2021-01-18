@@ -11,4 +11,3 @@
     * [Customization](https://github.com/stuhli/dfirtrack/wiki/Customization)
 * Development
     * [Testing](https://github.com/stuhli/dfirtrack/wiki/Testing)
-* [Roadmap](https://github.com/stuhli/dfirtrack/wiki/Roadmap)
