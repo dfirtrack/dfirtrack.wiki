@@ -69,7 +69,3 @@ to
 ```
 ExecStart={{ venv_dir }}/bin/gunicorn --log-file={{ log_dir }}/gunicorn.log --timeout 720 --workers 4 --bind localhost:5000 dfirtrack.wsgi
 ```
-
-### DataTables
-
-_The performance issues regarding huge DataTables have not yet been addressed ([Roadmap](https://github.com/stuhli/dfirtrack/wiki/Roadmap))._

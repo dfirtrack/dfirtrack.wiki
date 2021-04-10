@@ -12,4 +12,4 @@ docker-compose up
 Internal variables can be set via `docker/.env`.
 The container has to be rebuild afterwards.
 
-Further details can be found in `docker/README.md`.
+Further details can be found in the [docker README](https://github.com/stuhli/dfirtrack/tree/master/docker).

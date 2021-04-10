@@ -1,11 +1,5 @@
 # Playing around with example data
 
-To test some features of DFIRTrack to import data (named "Importers" or "Creators"), some files containing example data are delivered.
-These files should help you to understand, how some features work.
-They should also show you, how formats of files are expected to be (note that there is no complete testing implemented so far for proper format or content in every case).
-They are essentially named after the corresponding python modules to make them easier to find if you want to adapt them.
-You can find them in the folder `example_data`.
-
 ## Clear database
 
 To reuse an instance of DFIRTrack after testing you don't have to reinstall everything (in case you do not use [Docker](https://github.com/stuhli/dfirtrack/wiki/Docker)).
