@@ -7,6 +7,7 @@
     * [Example data](https://github.com/stuhli/dfirtrack/wiki/Example-data)
     * [Import data](https://github.com/stuhli/dfirtrack/wiki/Import-data)
     * [Export data](https://github.com/stuhli/dfirtrack/wiki/Export-data)
+    * [Modify data](https://github.com/stuhli/dfirtrack/wiki/Modify-data)
     * [Using scheduled tasks](https://github.com/stuhli/dfirtrack/wiki/Using-scheduled-tasks)
     * [Customization](https://github.com/stuhli/dfirtrack/wiki/Customization)
 * Development
