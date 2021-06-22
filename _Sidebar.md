@@ -12,3 +12,4 @@
     * [Customization](https://github.com/stuhli/dfirtrack/wiki/Customization)
 * Development
     * [Testing](https://github.com/stuhli/dfirtrack/wiki/Testing)
+    * [Data model](https://github.com/stuhli/dfirtrack/wiki/Data-model)
