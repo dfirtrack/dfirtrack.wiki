@@ -11,5 +11,5 @@
     * [Using scheduled tasks](https://github.com/stuhli/dfirtrack/wiki/Using-scheduled-tasks)
     * [Customization](https://github.com/stuhli/dfirtrack/wiki/Customization)
 * Development
-    * [Testing](https://github.com/stuhli/dfirtrack/wiki/Testing)
+    * [Testing and implemented GitHub actions](https://github.com/stuhli/dfirtrack/wiki/Testing)
     * [Data model](https://github.com/stuhli/dfirtrack/wiki/Data-model)
