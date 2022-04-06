@@ -13,3 +13,4 @@
 * Development
     * [Testing and implemented GitHub actions](https://github.com/stuhli/dfirtrack/wiki/Testing)
     * [Data model](https://github.com/stuhli/dfirtrack/wiki/Data-model)
+    * [How to update external dependencies](https://github.com/dfirtrack/dfirtrack/wiki/How-to-update-external-dependencies)
