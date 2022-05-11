@@ -7,6 +7,7 @@ The following distributions are currently tested:
 
 * Ubuntu 18.04 LTS
 * Ubuntu 20.04 LTS
+* Ubuntu 22.04 LTS
 
 Beside the installation of DFIRTrack several tasks are executed alongside.
 It is planned to build another role that only takes the minimum needed steps for successful plain installation.
