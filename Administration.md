@@ -8,7 +8,7 @@ These are intended to help simplify repetitive administrative activities for whi
 ### Add users
 
 * Module:
-    * `dfirtrack_main.management.commands.add_user`
+    * `dfirtrack_main.management.commands.add_users`
 * Version: _v2.4.11_ or above
 * Basic usage: `python manage.py add_users <USERFILE>`
 
@@ -46,7 +46,7 @@ optional arguments:
 ### Add users to group
 
 * Module:
-    * `dfirtrack_main.management.commands.add_user_to_group`
+    * `dfirtrack_main.management.commands.add_users_to_group`
 * Version: _v2.4.11_ or above
 * Basic usage: `python manage.py add_users_to_group <USERFILE> <GROUPNAME>`
 
