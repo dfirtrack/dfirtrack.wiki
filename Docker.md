@@ -4,9 +4,9 @@
 
 * Version: _v2.4.8_ or above
 
-There are pre-build docker images on [Docker Hub](https://hub.docker.com/repository/docker/dfirtrack/dfirtrack) representing the following versions:
+There are pre-build docker images on [Docker Hub](https://hub.docker.com/r/dfirtrack/dfirtrack) representing the following versions:
 
-* `latest` - represents the latest tag of DFIRTrack
+* `latest` - represents the most recent named tag of DFIRTrack
 * `<TAG>` - represents the corresponding named tag of DFIRTrack
 * `master` - represents the master branch of DFIRTrack
 * `develop` - represents the develop branch of DFIRTrack
