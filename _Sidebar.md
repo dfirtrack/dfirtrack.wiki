@@ -10,6 +10,7 @@
     * [Modify data](https://github.com/stuhli/dfirtrack/wiki/Modify-data)
     * [Using scheduled tasks](https://github.com/stuhli/dfirtrack/wiki/Using-scheduled-tasks)
     * [Customization](https://github.com/stuhli/dfirtrack/wiki/Customization)
+    * [Administration](https://github.com/stuhli/dfirtrack/wiki/Administration)
 * Development
     * [Testing and implemented GitHub actions](https://github.com/stuhli/dfirtrack/wiki/Testing)
     * [Data model](https://github.com/stuhli/dfirtrack/wiki/Data-model)
