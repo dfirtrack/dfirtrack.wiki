@@ -19,10 +19,25 @@ DFIRTrack was successfully tested and installed on the following distributions /
 * create admin user and follow the provided instructions: `(venv) $ python3 manage.py createsuperuser`
 * start development server: `(venv) $ python3 manage.py runserver` or `(venv) $ python3 manage.py runserver 0:8000`
 * browse to [localhost:8000](http://localhost:8000) or <IP>:8000 and log in
+* proceed with _troubleshooting_ section, if you encounter errors
 
-If you use this setup for testing and you do not create a `local_settings.py` file, turn on debug mode in `dfirtrack/settings.py` (otherwise you will encounter issues with the static files):
+### Troubleshooting
 
-`DEBUG = True`
+#### No static files
+
+If you use this development setup for testing and your browser can't get static files, turn on debug mode.
+
+* `dfirtrack/settings.py`
+    * `DEBUG = True`
+
+#### No login possible
+
+If you use this development setup for testing and can't login (valid credentials, but redirects to login page, without error), it has to do with the fact that the session cookies are not sent over insecure HTTP.
+
+* `dfirtrack/settings.py`
+    * `SESSION_COOKIE_SECURE = False`
+
+Some browsers may send cookies over insecure HTTP even with _Secure_ flag if the host is localhost, so debugging might be a bit confusing.
 
 ## Production installation
 
