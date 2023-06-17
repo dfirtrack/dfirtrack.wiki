@@ -2,12 +2,15 @@
 
 ## About
 
-The [Ansible](https://docs.ansible.com/ansible/latest/index.html) playbook and role (`ansible`) were made for installing DFIRTrack on a Linux server.
+The [Ansible](https://docs.ansible.com/ansible/latest/index.html) playbook and role (`ansible`) were made for installing DFIRTrack on a Ubuntu server.
 The following distributions are currently tested:
 
 * Ubuntu 18.04 LTS
 * Ubuntu 20.04 LTS
+* Ubuntu 20.10
+* Ubuntu 21.10
 * Ubuntu 22.04 LTS
+* Ubuntu 22.10
 
 Beside the installation of DFIRTrack several tasks are executed alongside.
 It is planned to build another role that only takes the minimum needed steps for successful plain installation.
