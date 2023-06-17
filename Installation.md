@@ -27,14 +27,14 @@ DFIRTrack was successfully tested and installed on the following distributions /
 
 If you use this development setup for testing and your browser can't get static files, turn on debug mode.
 
-* `dfirtrack/settings.py`
+* `dfirtrack/settings.py` or `dfirtrack/local_settings.py`
     * `DEBUG = True`
 
 #### No login possible
 
-If you use this development setup for testing and can't login (valid credentials, but redirects to login page, without error), it has to do with the fact that the session cookies are not sent over insecure HTTP.
+If you use this development setup for testing and can't login (valid credentials, but redirects to login page without error), it has to do with the fact that the session cookies are not sent over insecure HTTP.
 
-* `dfirtrack/settings.py`
+* `dfirtrack/settings.py` or `dfirtrack/local_settings.py`
     * `SESSION_COOKIE_SECURE = False`
 
 Some browsers may send cookies over insecure HTTP even with _Secure_ flag if the host is localhost, so debugging might be a bit confusing.
